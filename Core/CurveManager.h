@@ -85,7 +85,6 @@ public:
         }
     }
 
-    // Отдельный контейнер только для окружностей, отсортированный по радиусу
     vector<const Circle*> GetSortedCircles() const
     {
         vector<const Circle*> circles = GetCircles();
@@ -98,7 +97,7 @@ public:
         return circles;
     }
 
-    // Сумма радиусов всех окружностей
+
     double GetCirclesRadiusSum() const
     {
         const vector<const Circle*> circles = GetCircles();
