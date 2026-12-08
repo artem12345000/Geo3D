@@ -96,7 +96,7 @@ double MainWindow::Input(const char* str, double value, int y)
 // прокрутка
 void MainWindow::Scroll(Rectangle rect, int count, int visible, int& offset, int id)
 {
-    // отграничение
+    // прокрутка, отграничение
     int limit = max(0, count - visible);
     Vector2 mouse = GetMousePosition();
     if (CheckCollisionPointRec(mouse, rect))
